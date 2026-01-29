@@ -11,8 +11,9 @@ high-level phases described in the [project README](../README.md).
 
 ## Phase 1 — Data Backbone
 
+- [x] Detailed data pipeline design and interfaces.
+- [/] Sample ETL pipeline covering molecule ingestion and cleaning.
 - [ ] Data catalog structure in `configs/data/` with validation schemas.
-- [ ] Sample ETL pipeline covering molecule ingestion and cleaning.
 - [ ] Feature store integration for experiment reproducibility.
 
 ## Phase 2 — Modeling Core
